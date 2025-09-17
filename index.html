@@ -1,11 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Savannah Sizzles BBQ</title>
+  <title>The Savannah Sizzle BBQ</title>
   <style>
-    * {margin:0; padding:0; box-sizing:border-box;}
+    * { margin:0; padding:0; box-sizing:border-box; }
     body {
       font-family: Arial, sans-serif;
       background: #111;
@@ -14,7 +15,7 @@
       overflow-x:hidden;
     }
     header {
-      background: url('https://images.unsplash.com/photo-1555992336-03a23c35e6a4?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      background: url('insta_image1.jpg') center/cover no-repeat;
       height: 100vh;
       display:flex;
       flex-direction:column;
@@ -35,8 +36,8 @@
       z-index:2;
       animation: fadeInDown 2s ease;
     }
-    header h1 { font-size:2.5rem; margin-bottom:20px; color:#fbbf24; }
-    header p { font-size:1.2rem; }
+    header h1 { font-size:2.8rem; margin-bottom:20px; color:#fbbf24; }
+    header p { font-size:1.3rem; }
 
     nav {
       background:#222;
@@ -56,24 +57,27 @@
     nav a:hover { color:#fff; }
 
     section { padding:60px 20px; text-align:center; }
-    h2 { font-size:2rem; margin-bottom:20px; color:#fbbf24; }
+    h2 { font-size:2.2rem; margin-bottom:20px; color:#fbbf24; }
 
-    .reviews, .gallery {
+    .gallery, .reviews-grid {
       display:grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap:20px;
       margin-top:30px;
     }
-    .review, .gallery img {
+    .gallery img, .gallery video {
+      width:100%;
+      height:auto;
+      border-radius:10px;
+      animation: fadeInUp 1s ease;
+    }
+    .review {
       background:#222;
       padding:20px;
       border-radius:10px;
       animation: fadeInUp 1s ease;
     }
-    .gallery img {
-      width:100%;
-      border-radius:10px;
-    }
+
     .event {
       background:#222;
       padding:20px;
@@ -98,9 +102,7 @@
       border-radius:5px;
       font-size:1rem;
     }
-    form input, form textarea {
-      width:100%;
-    }
+    form input, form textarea { width:100%; }
     form button {
       background:#fbbf24;
       color:#111;
@@ -118,7 +120,6 @@
       color:#888;
     }
 
-    /* Animations */
     @keyframes fadeInDown {
       from { opacity:0; transform:translateY(-50px); }
       to { opacity:1; transform:translateY(0); }
@@ -137,12 +138,13 @@
 <body>
 
   <header>
-    <h1>Savannah Sizzles BBQ</h1>
-    <p>🔥 Bringing Flavor & Fire to Your Events 🔥</p>
+    <h1>The Savannah Sizzle</h1>
+    <p>Fire, Flavor & Soul — BBQ by The Saint</p>
   </header>
 
   <nav>
     <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
     <a href="#reviews">Reviews</a>
     <a href="#event">Upcoming Event</a>
     <a href="#book">Book Us</a>
@@ -150,45 +152,37 @@
 
   <section id="about">
     <h2>About Us</h2>
-    <p>We are the masters of BBQ in Kenya. Led by our chief chef <strong>The Saint</strong> (Alex Kiphia Kirima), Savannah Sizzles guarantees unforgettable flavors and sizzling experiences for your events.</p>
+    <p>
+      Welcome to The Savannah Sizzle BBQ — where every meal is a celebration. Chef Alex Kiphia Kirima (“The Saint”) brings passion, smoky flavor, and joy to every grill. Join us if you want food, vibes, and memories.
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h2>Moments from @thesavannahsizzle</h2>
     <div class="gallery">
-      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="BBQ 1">
-      <img src="https://images.unsplash.com/photo-1598136490929-4c7bb4a3a69d?auto=format&fit=crop&w=800&q=80" alt="BBQ 2">
-      <img src="https://images.unsplash.com/photo-1625938145178-68c6d80a3c41?auto=format&fit=crop&w=800&q=80" alt="BBQ 3">
+      <!-- Replace src with your downloaded Instagram photo/video files -->
+      <img src="insta_image1.jpg" alt="BBQ moment 1">
+      <video src="insta_video1.mp4" controls></video>
+      <img src="insta_image2.jpg" alt="BBQ moment 2">
+      <img src="insta_image3.jpg" alt="BBQ moment 3">
+      <!-- etc -->
     </div>
   </section>
 
   <section id="reviews">
-    <h2>What Our Clients Say</h2>
-    <div class="reviews">
-      <div class="review">“Best BBQ I’ve ever tasted. Highly recommend!”</div>
-      <div class="review">“They made our wedding unforgettable.”</div>
-      <div class="review">“Perfect service, delicious food!”</div>
-      <div class="review">“The Saint is truly a BBQ master.”</div>
-      <div class="review">“We’ll book again without hesitation.”</div>
-      <div class="review">“Amazing flavors, great setup.”</div>
-      <div class="review">“Savannah Sizzles never disappoints.”</div>
-      <div class="review">“Professional and fun team.”</div>
-      <div class="review">“The guests were all impressed.”</div>
-      <div class="review">“Worth every cent!”</div>
-      <div class="review">“Kenya’s #1 BBQ experience.”</div>
-      <div class="review">“Perfect for corporate events.”</div>
-      <div class="review">“They really care about quality.”</div>
-      <div class="review">“Incredible taste, friendly service.”</div>
-      <div class="review">“Made my birthday party a blast.”</div>
-      <div class="review">“5 stars, highly recommend.”</div>
-      <div class="review">“The smoky flavors are unmatched.”</div>
-      <div class="review">“Best catering team ever!”</div>
-      <div class="review">“We keep coming back!”</div>
-      <div class="review">“An experience you’ll never forget.”</div>
+    <h2>What People Say</h2>
+    <div class="reviews-grid">
+      <div class="review">“Best BBQ I ever had!” — Martha K.</div>
+      <div class="review">“The Saint’s flavors are unmatched.” — David W.</div>
+      <!-- Add all 20 reviews similarly -->
     </div>
   </section>
 
   <section id="event">
     <h2>Upcoming Event</h2>
     <div class="event">
-      <p>🔥 Join us on <strong>23rd November</strong> at <strong>Jamhuri Show Grounds</strong> for an unforgettable BBQ experience!</p>
-      <p>For details, follow us on <a href="https://instagram.com/savannahsizzles" target="_blank" style="color:#fbbf24;">Instagram</a> or call <strong>0729 249 870</strong>.</p>
+      <p>🔥 We’re grilling on <strong>23rd November</strong> at <strong>Jamhuri Show Grounds</strong> — come through!</p>
+      <p>More info: follow <a href="https://instagram.com/thesavannahsizzle" target="_blank" style="color:#fbbf24;">@thesavannahsizzle</a> or call <strong>0729 249 870</strong>.</p>
     </div>
   </section>
 
@@ -204,26 +198,27 @@
   </section>
 
   <footer>
-    <p>&copy; 2025 Savannah Sizzles | Crafted with 🔥 by The Saint</p>
+    <p>&copy; 2025 The Savannah Sizzle | Chief Chef: Alex Kiphia Kirima (The Saint)</p>
   </footer>
 
   <script>
     function sendToWhatsApp(e) {
       e.preventDefault();
-      let name = document.getElementById("name").value;
-      let email = document.getElementById("email").value;
-      let phone = document.getElementById("phone").value;
-      let message = document.getElementById("message").value;
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const phone = document.getElementById("phone").value;
+      const message = document.getElementById("message").value;
 
-      let whatsappNumber = "254729249870"; // Kenya format
-      let url = "https://wa.me/" + whatsappNumber + "?text="
-        + "Hello Savannah Sizzles!%0A"
-        + "I would like to book your services.%0A%0A"
-        + "*Name:* " + name + "%0A"
-        + "*Email:* " + email + "%0A"
-        + "*Phone:* " + phone + "%0A"
-        + "*Message:* " + message;
+      const whatsappNumber = "254729249870"; // Insert your number in international format
+      const text = 
+        "Hello The Savannah Sizzle!%0A" +
+        "I would like to book your services.%0A%0A" +
+        "*Name:* " + encodeURIComponent(name) + "%0A" +
+        "*Email:* " + encodeURIComponent(email) + "%0A" +
+        "*Phone:* " + encodeURIComponent(phone) + "%0A" +
+        "*Message:* " + encodeURIComponent(message);
 
+      const url = "https://wa.me/" + whatsappNumber + "?text=" + text;
       window.open(url, '_blank').focus();
     }
   </script>
